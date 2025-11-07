@@ -25,7 +25,7 @@
     "typescript": "^5.8.3"
   },
   "scripts": {
-    "dev": "tsx watch index.ts",
+    "dev": "node init && tsx watch index.ts",
     "lint": "eslint . --ext .ts,.js",
     "lint:fix": "eslint . --ext .ts,.js --fix"
   }
